@@ -27,9 +27,9 @@ Glow starts under the highlighter. A sheer, light-reflecting base makes the skin
 
 How to apply it: dot a little on the high points of the face, or mix a drop into your moisturizer or foundation, and press it in with your fingertips. Less is more, because you can always add another layer.
 
-**The splurge:** [Charlotte Tilbury Hollywood Flawless Filter](https://www.amazon.com/dp/B0BT5ZHHDT?tag=creativedi03c-20) is listed as a multi-use primer, complexion booster and illuminating liquid highlighter with sheer coverage. It is a cult favorite for a reason: one bottle can work as a base, a mixer or a highlighter, depending on how you use it.
+**The splurge:** [Charlotte Tilbury Hollywood Flawless Filter](https://link.amazon/B06qF8sfe) is listed as a multi-use primer, complexion booster and illuminating liquid highlighter with sheer coverage. It is a cult favorite for a reason: one bottle can work as a base, a mixer or a highlighter, depending on how you use it.
 
-**The everyday:** [e.l.f. Halo Glow Liquid Filter](https://www.amazon.com/dp/B0B5MG15B2?tag=creativedi03c-20) is described as a complexion booster for a glowing, soft-focus look, infused with hyaluronic acid and made vegan and cruelty-free. It comes in a wide range of shades, so you can match your skin tone closely.
+**The everyday:** [e.l.f. Halo Glow Liquid Filter](https://link.amazon/B07EkD5n6) is described as a complexion booster for a glowing, soft-focus look, infused with hyaluronic acid and made vegan and cruelty-free. It comes in a wide range of shades, so you can match your skin tone closely.
 
 Pick the Charlotte Tilbury filter if you want a single product that does several jobs and sits in your makeup bag all year. Pick the e.l.f. one if you want to try the glowy base trend without a big commitment.
 
@@ -39,9 +39,9 @@ This is the classic glow step. A powder highlighter on the tops of the cheekbone
 
 How to apply it: use a fluffy brush and sweep the powder along the tops of the cheekbones, a touch on the bridge of the nose and the cupid's bow. Skip the inner corners if you want a softer finish.
 
-**The splurge:** [Hourglass Ambient Lighting Finishing Powder in Luminous Light](https://www.amazon.com/dp/B00B195I7Y?tag=creativedi03c-20) is a finishing powder designed to soften the look of skin with a diffused glow. It is a pretty, delicate sort of highlight, rather than a bold stripe, and it layers well.
+**The splurge:** [Hourglass Ambient Lighting Finishing Powder in Luminous Light](https://link.amazon/B01ZMhncI) is a finishing powder designed to soften the look of skin with a diffused glow. It is a pretty, delicate sort of highlight, rather than a bold stripe, and it layers well.
 
-**The everyday:** [Milani Strobelight Instant Glow Powder in Sunglow](https://www.amazon.com/dp/B06XB38P47?tag=creativedi03c-20) is a vegan, cruelty-free face highlighter with shimmer shades that the listing says can be used to shape, contour and highlight. It is a drugstore staple that suits anyone who likes a warmer, golden glow.
+**The everyday:** [Milani Strobelight Instant Glow Powder in Sunglow](https://link.amazon/B0hx1zSCv) is a vegan, cruelty-free face highlighter with shimmer shades that the listing says can be used to shape, contour and highlight. It is a drugstore staple that suits anyone who likes a warmer, golden glow.
 
 Pick Hourglass if you want a soft, refined finish and a compact that feels special on a party-night vanity. Pick Milani if you want a more visible shine for a smaller outlay.
 
@@ -53,9 +53,9 @@ Once you have a powder highlight, a liquid layer adds the wet, dewy look that is
 
 How to apply it: tap a few small dots onto the cheekbones, the brow bone and the cupid's bow, then blend with your fingertips so the edges disappear. For a softer, subtler version, mix a drop into a little moisturizer first.
 
-**The splurge:** [Rare Beauty Positive Light Liquid Luminizer in Enlighten](https://www.amazon.com/dp/B08KFS12JR?tag=creativedi03c-20) is a liquid highlighter in a champagne shade, in a small bottle. Liquid highlighters are used a few dots at a time, so one bottle tends to last a good while.
+**The splurge:** [Rare Beauty Positive Light Liquid Luminizer in Enlighten](https://link.amazon/B0gWfJhAD) is a liquid highlighter in a champagne shade, in a small bottle. Liquid highlighters are used a few dots at a time, so one bottle tends to last a good while.
 
-**The everyday:** [NYX Professional Makeup Away We Glow Liquid Highlighter in Daytime Halo](https://www.amazon.com/dp/B01N6KH9HI?tag=creativedi03c-20) is a liquid highlighter in a flattering, light-catching shade, in a 0.22 fluid ounce bottle. It is a handy pick if you want a glowy liquid look without spending much.
+**The everyday:** [NYX Professional Makeup Away We Glow Liquid Highlighter in Daytime Halo](https://link.amazon/B0doPi8CM) is a liquid highlighter in a flattering, light-catching shade, in a 0.22 fluid ounce bottle. It is a handy pick if you want a glowy liquid look without spending much.
 
 Pick Rare Beauty if you like a champagne glow and a polished feel. Pick NYX if you want a dependable liquid highlighter to keep around for the whole party season.
 
@@ -67,9 +67,9 @@ This is the step that makes a party outfit pop. A shimmering luminizer on the co
 
 How to apply it: smooth a small amount over the tops of the shoulders, the collarbones and down the center of the legs. Blend with your palms, then let it dry for a minute before you get dressed so it does not rub off on fabric.
 
-**The splurge:** [Fenty Beauty Body Lava Body Luminizer](https://www.amazon.com/dp/B07C5BLM21?tag=creativedi03c-20) is a body luminizer from a brand famous for inclusive shade ranges. Check the listing for the available shades and choose the one that sits closest to your skin tone for the most natural shimmer.
+**The splurge:** [Fenty Beauty Body Lava Body Luminizer](https://link.amazon/B0d6Fdnty) is a body luminizer from a brand famous for inclusive shade ranges. Check the listing for the available shades and choose the one that sits closest to your skin tone for the most natural shimmer.
 
-**The everyday:** [Hard Candy Just Glow Head-to-Toe Body Luminizer in 1519 Gold](https://www.amazon.com/dp/B07JMD59KP?tag=creativedi03c-20) is a 3.8 fluid ounce bottle with a golden tone made for the whole body. A bigger bottle makes sense here, since body shimmer is used in larger amounts.
+**The everyday:** [Hard Candy Just Glow Head-to-Toe Body Luminizer in 1519 Gold](https://link.amazon/B01mwmp0r) is a 3.8 fluid ounce bottle with a golden tone made for the whole body. A bigger bottle makes sense here, since body shimmer is used in larger amounts.
 
 Pick Fenty if you want a very polished shimmer for a big night and like to keep a bottle for the year. Pick Hard Candy if you want to cover plenty of skin without watching how much you squeeze out.
 
@@ -81,9 +81,9 @@ A shimmering body oil is the softest way to wear body glow. Instead of a bright,
 
 How to apply it: press a few drops into your hands, warm them up and smooth the oil over the shoulders, arms and legs. Pat it into the collarbones last, where you want the most glow.
 
-**The splurge:** [Sol de Janeiro Glowmotions Glow Body Oil Travel Size Duo](https://www.amazon.com/dp/B0FBB9KH9H?tag=creativedi03c-20) is a pair of travel-size shimmering glow oils from a brand loved for its warm, gourmand scents. The small size is handy for a weekend away or a party bag, and it is a lovely gift too.
+**The splurge:** [Sol de Janeiro Glowmotions Glow Body Oil Travel Size Duo](https://link.amazon/B0hjbUWAY) is a pair of travel-size shimmering glow oils from a brand loved for its warm, gourmand scents. The small size is handy for a weekend away or a party bag, and it is a lovely gift too.
 
-**The everyday:** [Palmer's Shimmer Body Oil with Cocoa Butter Formula and Vitamin E](https://www.amazon.com/dp/B0D8QLGD8Q?tag=creativedi03c-20) is a 5.1 fluid ounce bottle of shimmery body oil. A drugstore bottle like this suits anyone who wants to go all over without worrying about running out.
+**The everyday:** [Palmer's Shimmer Body Oil with Cocoa Butter Formula and Vitamin E](https://link.amazon/B03MmALRE) is a 5.1 fluid ounce bottle of shimmery body oil. A drugstore bottle like this suits anyone who wants to go all over without worrying about running out.
 
 Choose the Sol de Janeiro duo if you want a giftable little luxury and a scent that feels like a party. Choose Palmer's if you want a larger bottle to use all season.
 
