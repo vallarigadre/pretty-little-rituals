@@ -27,9 +27,9 @@ Everything below is described from the Amazon listings, so check each listing fo
 
 Exfoliating pads are the step Medicube built its reputation on. A pad is a quick way to swipe on a leave-on exfoliating treatment after cleansing, and the dual-textured style gives you a smoother side and a textured side to use as you like.
 
-**The everyday:** [medicube Zero Pore Pad 2.0](https://www.amazon.com/dp/B09V7Z4TJG?tag=creativedi03c-20) is listed as dual-textured toner pads made for exfoliation and pore care. It is the one most people mean when they say they bought Medicube, and a gentler "mild" version exists if your skin is sensitive.
+**The everyday:** [medicube Zero Pore Pad 2.0](https://link.amazon/B0j6vXTlq) is listed as dual-textured toner pads made for exfoliation and pore care. It is the one most people mean when they say they bought Medicube, and a gentler "mild" version exists if your skin is sensitive.
 
-**The splurge:** [Dr. Dennis Gross Anti-Aging Resurfacing Peel Pads](https://www.amazon.com/dp/B07JMPZ6W7?tag=creativedi03c-20) are listed with AHA and BHA, including glycolic, lactic and salicylic acids. They are a more polished, prestige-brand approach to the same idea of a quick pad that resurfaces.
+**The splurge:** [Dr. Dennis Gross Anti-Aging Resurfacing Peel Pads](https://link.amazon/B0fODTn2o) are listed with AHA and BHA, including glycolic, lactic and salicylic acids. They are a more polished, prestige-brand approach to the same idea of a quick pad that resurfaces.
 
 Pick Medicube if you want to try the pore pad trend without much commitment. Pick Dr. Dennis Gross if you like a prestige skincare brand and want a more formal peel-style routine. Either way, go slowly at first and always wear sunscreen in the morning.
 
@@ -37,9 +37,9 @@ Pick Medicube if you want to try the pore pad trend without much commitment. Pic
 
 Serums are where you can really see the difference between a trend and a staple. PDRN is the ingredient on everyone's feed right now, and Medicube has leaned into it with a pink serum that is paired with a vitamin C one.
 
-**The everyday:** [medicube Glow Activating Serum Duo with Pink PDRN Peptide and Deep Vitamin C Capsule Serum](https://www.amazon.com/dp/B0GSKHVRFR?tag=creativedi03c-20) pairs two serums in one set, one aimed at a glowy finish and one with vitamin C for a brighter-looking complexion. It is a good way to try two popular Korean serum ideas at once.
+**The everyday:** [medicube Glow Activating Serum Duo with Pink PDRN Peptide and Deep Vitamin C Capsule Serum](https://link.amazon/B04HiNE7k) pairs two serums in one set, one aimed at a glowy finish and one with vitamin C for a brighter-looking complexion. It is a good way to try two popular Korean serum ideas at once.
 
-**The splurge:** [Estée Lauder Advanced Night Repair Face Serum](https://www.amazon.com/dp/B08G1DQ6X5?tag=creativedi03c-20) is a long-running prestige serum, listed with hyaluronic acid and peptides. It is the kind of bottle people keep on a vanity for years, and the dropper feels as polished as the formula.
+**The splurge:** [Estée Lauder Advanced Night Repair Face Serum](https://link.amazon/B0gNqWkFA) is a long-running prestige serum, listed with hyaluronic acid and peptides. It is the kind of bottle people keep on a vanity for years, and the dropper feels as polished as the formula.
 
 Pick Medicube if you want to play with newer ingredients. Pick Estée Lauder if you want one trusted serum that has been a department-store staple for a long time.
 
@@ -49,9 +49,9 @@ Pick Medicube if you want to play with newer ingredients. Pick Estée Lauder if 
 
 Winter skin tends to want a richer cream, and this is where the two ends of the market feel most different. A jelly texture feels cool and bouncy, while a luxury marine cream feels more cushioned.
 
-**The everyday:** [medicube Collagen Jelly Cream](https://www.amazon.com/dp/B0CM2PPNMW?tag=creativedi03c-20) is listed with niacinamide and freeze-dried hydrolyzed collagen, in a 3.71 fluid ounce jar. The brand describes it as a moisturizer for plump-looking skin, and the jelly texture is a big part of its fan following.
+**The everyday:** [medicube Collagen Jelly Cream](https://link.amazon/B06IT6en1) is listed with niacinamide and freeze-dried hydrolyzed collagen, in a 3.71 fluid ounce jar. The brand describes it as a moisturizer for plump-looking skin, and the jelly texture is a big part of its fan following.
 
-**The splurge:** [ELEMIS Pro-Collagen Marine Cream](https://www.amazon.com/dp/B0BPCTJX7K?tag=creativedi03c-20) is a lightweight daily face moisturizer from a spa brand that has been making this cream for years. It is the lighter, silkier option, with a fresh feel that suits anyone who dislikes heavy creams.
+**The splurge:** [ELEMIS Pro-Collagen Marine Cream](https://link.amazon/B0c61oact) is a lightweight daily face moisturizer from a spa brand that has been making this cream for years. It is the lighter, silkier option, with a fresh feel that suits anyone who dislikes heavy creams.
 
 **Authenticity tip:** for luxury skincare on Amazon, check that the listing says ships from and sold by Amazon, or by the official brand store.
 
@@ -61,9 +61,9 @@ Pick Medicube if you like a cooling, bouncy cream and a bigger jar. Pick Elemis 
 
 Collagen masks are one of the biggest searches of the season, and Medicube's overnight peel-off mask is one of the brand's best-known. You smooth it on at night, let it settle into a thin film, and peel it off in the morning.
 
-**The everyday:** [medicube Collagen Overnight Wrapping Peel Off Mask](https://www.amazon.com/dp/B0BRMYHMS5?tag=creativedi03c-20) is listed as an overnight peel-off facial mask for hydration and elasticity. It is a fun, slightly theatrical step, and a reasonable weekend treat if you like a ritual.
+**The everyday:** [medicube Collagen Overnight Wrapping Peel Off Mask](https://link.amazon/B00Zfa9o7) is listed as an overnight peel-off facial mask for hydration and elasticity. It is a fun, slightly theatrical step, and a reasonable weekend treat if you like a ritual.
 
-**The splurge:** [Lancôme Advanced Génifique Hydrogel Melting Sheet Mask](https://www.amazon.com/dp/B07933ZYNF?tag=creativedi03c-20) is a prestige hydrogel mask listed for radiance, smoothness and plumpness. A sheet mask is an easy, no-mess alternative, and it makes a lovely pre-party treat.
+**The splurge:** [Lancôme Advanced Génifique Hydrogel Melting Sheet Mask](https://link.amazon/B0dkndQLy) is a prestige hydrogel mask listed for radiance, smoothness and plumpness. A sheet mask is an easy, no-mess alternative, and it makes a lovely pre-party treat.
 
 Pick Medicube if you want a night-time mask you can leave on. Pick Lancôme if you want a quick, no-mess treat before an event.
 
@@ -73,9 +73,9 @@ Pick Medicube if you want a night-time mask you can leave on. Pick Lancôme if y
 
 Medicube's Age-R Booster Pro is the product that put the brand on the map. It is a multi-function device that people use with their skincare, and it turns up all over social media.
 
-**The everyday:** [medicube Booster Pro 6 in 1 Real Glass Glow Beauty Massager](https://www.amazon.com/dp/B0CWK6YQ7V?tag=creativedi03c-20) is listed as a six-in-one beauty massager and is the brand's best-known gadget. It is not an impulse buy, but it is much more approachable than many professional-style devices.
+**The everyday:** [medicube Booster Pro 6 in 1 Real Glass Glow Beauty Massager](https://link.amazon/B00lGAyCz) is listed as a six-in-one beauty massager and is the brand's best-known gadget. It is not an impulse buy, but it is much more approachable than many professional-style devices.
 
-**The splurge:** [FOREO BEAR mini Microcurrent Facial Device](https://www.amazon.com/dp/B08G97DX7M?tag=creativedi03c-20) is a compact microcurrent device from a prestige beauty tech brand. It is smaller and simpler than the Booster Pro, and a good fit if you want a sleek gadget for a vanity or travel bag.
+**The splurge:** [FOREO BEAR mini Microcurrent Facial Device](https://link.amazon/B0cooIU2A) is a compact microcurrent device from a prestige beauty tech brand. It is smaller and simpler than the Booster Pro, and a good fit if you want a sleek gadget for a vanity or travel bag.
 
 Pick Medicube if you want a feature-packed tool and enjoy the full routine. Pick FOREO if you prefer something small and polished. With either, follow the instructions in the box, patch test and skip it if your skin is irritated.
 
