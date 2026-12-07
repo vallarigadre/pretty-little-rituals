@@ -28,9 +28,9 @@ Everything below is described from the Amazon listings, so check each one for th
 
 This is the step the trend is built on. A serum goes on after cleansing and before moisturizer, and it is the easiest place to try PDRN without changing the rest of your routine.
 
-**The splurge:** [REJURAN Turnover Ampoule c-PDRN Face Serum](https://www.amazon.com/dp/B0DXK334JW?tag=creativedi03c-20) comes from the Korean brand most associated with PDRN's clinic roots. This listing is a 1.69 fluid ounce bottle, and the brand's whole line is built around the ingredient.
+**The splurge:** [REJURAN Turnover Ampoule c-PDRN Face Serum](https://link.amazon/B01mixiKq) comes from the Korean brand most associated with PDRN's clinic roots. This listing is a 1.69 fluid ounce bottle, and the brand's whole line is built around the ingredient.
 
-**The everyday:** [Anua PDRN Hyaluronic Acid Capsule 100 Serum](https://www.amazon.com/dp/B0DLB58CWR?tag=creativedi03c-20) is a 1.01 fluid ounce serum that pairs PDRN with hyaluronic acid. It is one of the most talked-about everyday options and a simple way to see what the fuss is about.
+**The everyday:** [Anua PDRN Hyaluronic Acid Capsule 100 Serum](https://link.amazon/B0esituTk) is a 1.01 fluid ounce serum that pairs PDRN with hyaluronic acid. It is one of the most talked-about everyday options and a simple way to see what the fuss is about.
 
 **Authenticity tip:** for prestige skincare on Amazon, check that the listing says ships from and sold by Amazon, or by the official brand store.
 
@@ -40,9 +40,9 @@ Pick Anua if this is your first PDRN product. Pick Rejuran if you like a brand w
 
 Not every PDRN product is a clear liquid. Some come as pink, peptide-rich serums, and some as richer oils, which suits winter when skin wants a bit more comfort.
 
-**The splurge:** [Rodial Salmon DNA Water-Oil Travel Size](https://www.amazon.com/dp/B0GQZM7Z8Q?tag=creativedi03c-20) is listed as a bi-phase face oil with polynucleotides, in a 0.6 fluid ounce size. It is a pretty, luxurious little bottle that you shake before using, and a good choice if you like a glowy, cushioned finish.
+**The splurge:** [Rodial Salmon DNA Water-Oil Travel Size](https://link.amazon/B03lWDdoG) is listed as a bi-phase face oil with polynucleotides, in a 0.6 fluid ounce size. It is a pretty, luxurious little bottle that you shake before using, and a good choice if you like a glowy, cushioned finish.
 
-**The everyday:** [medicube PDRN Pink Peptide Serum](https://www.amazon.com/dp/B0DCJ7952P?tag=creativedi03c-20) is listed as a pink serum for firmer, even-looking skin. It is the one you will see in a lot of Korean skincare videos, and it layers easily under cream.
+**The everyday:** [medicube PDRN Pink Peptide Serum](https://link.amazon/B02xYgOCH) is listed as a pink serum for firmer, even-looking skin. It is the one you will see in a lot of Korean skincare videos, and it layers easily under cream.
 
 Pick Medicube if you like a classic serum texture. Pick Rodial if you want a glossy, oil-based finish in a size that also works for travel.
 
@@ -52,9 +52,9 @@ Pick Medicube if you like a classic serum texture. Pick Rodial if you want a glo
 
 A cream is where PDRN meets the comfort you actually feel. In winter, this is the step that decides whether skin feels cozy or tight by afternoon.
 
-**The splurge:** [REJURAN Nutritive Cream](https://www.amazon.com/dp/B09GW8TLWG?tag=creativedi03c-20) is listed as a rich, hydrating c-PDRN moisturizer in a 1.69 fluid ounce jar. It is the plusher choice for dry winter skin.
+**The splurge:** [REJURAN Nutritive Cream](https://link.amazon/B0h9ucHcf) is listed as a rich, hydrating c-PDRN moisturizer in a 1.69 fluid ounce jar. It is the plusher choice for dry winter skin.
 
-**The everyday:** [VT Cosmetics PDRN Cream 100](https://www.amazon.com/dp/B0DG1NJDX1?tag=creativedi03c-20) is listed as a nourishing, lightweight moisturizer. It is a friendly pick if you dislike heavy creams or want to keep your routine light.
+**The everyday:** [VT Cosmetics PDRN Cream 100](https://link.amazon/B0dAfyGTd) is listed as a nourishing, lightweight moisturizer. It is a friendly pick if you dislike heavy creams or want to keep your routine light.
 
 Pick VT if you want a lighter daily cream. Pick Rejuran if your skin runs dry in cold weather and you enjoy a richer texture.
 
@@ -62,9 +62,9 @@ Pick VT if you want a lighter daily cream. Pick Rejuran if your skin runs dry in
 
 Masks are the most fun way to try PDRN, and a good party-season treat. Both of these are hydrogel styles, which means a jelly-like sheet that sits on the skin while you relax.
 
-**The splurge:** [Rodial Salmon DNA Hydrogel Face Mask](https://www.amazon.com/dp/B0GQZP5593?tag=creativedi03c-20) is a single polynucleotide sheet mask listed with NMN and hyaluronic acid, for hydration and a plumped look. Buying one mask is a gentle way to try a luxury brand without committing to a full set.
+**The splurge:** [Rodial Salmon DNA Hydrogel Face Mask](https://link.amazon/B04HjOKIg) is a single polynucleotide sheet mask listed with NMN and hyaluronic acid, for hydration and a plumped look. Buying one mask is a gentle way to try a luxury brand without committing to a full set.
 
-**The everyday:** [BIODANCE Caviar PDRN Real Deep Mask](https://www.amazon.com/dp/B0GY427BJK?tag=creativedi03c-20) is a four-pack overnight hydrogel mask listed for firming and radiance. You apply it in the evening and leave it on while you sleep, so it is a very easy ritual.
+**The everyday:** [BIODANCE Caviar PDRN Real Deep Mask](https://link.amazon/B0f4Z2G9o) is a four-pack overnight hydrogel mask listed for firming and radiance. You apply it in the evening and leave it on while you sleep, so it is a very easy ritual.
 
 Pick Biodance if you want several masks for the price of a luxury one. Pick Rodial for a single, gift-worthy treat before an event.
 
@@ -74,9 +74,9 @@ Pick Biodance if you want several masks for the price of a luxury one. Pick Rodi
 
 A lightweight layer under your serum or over makeup gives skin a drink of water-based hydration. It is the least dramatic step, and often the one you will use most.
 
-**The splurge:** [REJURAN Moisture Treatment Essence](https://www.amazon.com/dp/B0CX1C6ZT5?tag=creativedi03c-20) is a 2.46 fluid ounce hydrating essence listed with c-PDRN and PDRx. It is a calm, watery step to pat in before your serum.
+**The splurge:** [REJURAN Moisture Treatment Essence](https://link.amazon/B01puau3B) is a 2.46 fluid ounce hydrating essence listed with c-PDRN and PDRx. It is a calm, watery step to pat in before your serum.
 
-**The everyday:** [Anua PDRN Mist and Serum Duo](https://www.amazon.com/dp/B0GY484RKS?tag=creativedi03c-20) pairs a mist with a serum in one set, which makes it a good starter bundle. The mist is handy over makeup or at your desk when the heating is on.
+**The everyday:** [Anua PDRN Mist and Serum Duo](https://link.amazon/B044WYXVu) pairs a mist with a serum in one set, which makes it a good starter bundle. The mist is handy over makeup or at your desk when the heating is on.
 
 Pick Anua if you want a small, easy bundle. Pick Rejuran if you like the idea of one brand across the whole routine.
 
