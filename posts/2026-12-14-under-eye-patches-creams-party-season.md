@@ -26,9 +26,9 @@ So here is a plain-spoken guide to five under eye steps, each with a prestige pi
 
 This is the classic pre-party step. Gel patches are small, jelly-like crescents that you press under the eyes for a few minutes while you do your hair or pour a coffee. They feel cool and fresh, and they are the easiest way to turn getting ready into a ritual.
 
-**The splurge:** [Patchology Serve Chilled Bubbly Eye Gels](https://www.amazon.com/dp/B09FYHDGXX?tag=creativedi03c-20) are listed as hydrating under eye gel patches with niacinamide and vitamin C, in a five-pair pack. The name tells you the mood: they are made for a champagne-flavored kind of evening, and they make a pretty little gift too.
+**The splurge:** [Patchology Serve Chilled Bubbly Eye Gels](https://link.amazon/B00kMM2Z1) are listed as hydrating under eye gel patches with niacinamide and vitamin C, in a five-pair pack. The name tells you the mood: they are made for a champagne-flavored kind of evening, and they make a pretty little gift too.
 
-**The everyday:** [Neutrogena Hydro Boost Hydrogel Eye Patches](https://www.amazon.com/dp/B0GX3FVJFB?tag=creativedi03c-20) come in a ten-pair pack and are listed as fragrance-free. That bigger count makes them an easy way to get through a whole month of parties without rationing.
+**The everyday:** [Neutrogena Hydro Boost Hydrogel Eye Patches](https://link.amazon/B06iRPAwJ) come in a ten-pair pack and are listed as fragrance-free. That bigger count makes them an easy way to get through a whole month of parties without rationing.
 
 Pick Patchology if you want a treat for a special night, or a small gift for a friend. Pick Neutrogena if you would like to use patches often and keep them in the bathroom drawer.
 
@@ -36,9 +36,9 @@ Pick Patchology if you want a treat for a special night, or a small gift for a f
 
 Some mornings call for something a bit more refreshing. Cooling patches are the ones people keep in the fridge, so they feel properly chilly when they go on. They are also lovely on the sofa the night before, with a face mask and a movie.
 
-**The splurge:** [Estée Lauder Advanced Night Repair Concentrated Recovery Eye Mask](https://www.amazon.com/dp/B06WLLXGQJ?tag=creativedi03c-20) comes from one of the best-known prestige names in night skincare. It is a sheet-style eye mask rather than a patch you peel and press, so it feels more like a spa treatment than a quick fix.
+**The splurge:** [Estée Lauder Advanced Night Repair Concentrated Recovery Eye Mask](https://link.amazon/B0fIFfvDu) comes from one of the best-known prestige names in night skincare. It is a sheet-style eye mask rather than a patch you peel and press, so it feels more like a spa treatment than a quick fix.
 
-**The everyday:** [The Good Patch De-Puff Cooling Hydrogel Under Eye Patches](https://www.amazon.com/dp/B0CMJCSXLL?tag=creativedi03c-20) are listed with caffeine, aloe vera and gotu kola, in a pack of six patch sets. They are made for the morning-after look, and the listing describes a cooling feel.
+**The everyday:** [The Good Patch De-Puff Cooling Hydrogel Under Eye Patches](https://link.amazon/B0fw27xnx) are listed with caffeine, aloe vera and gotu kola, in a pack of six patch sets. They are made for the morning-after look, and the listing describes a cooling feel.
 
 **Authenticity tip:** for luxury skincare on Amazon, check that the listing says ships from and sold by Amazon, or by the official brand store.
 
@@ -50,9 +50,9 @@ Pick Estée Lauder if you like a prestige step that feels special. Pick Good Pat
 
 If you wear concealer, a light eye cream matters more than you might think. A heavy cream can slide around, while a light gel-style one tends to sit nicely under makeup. This is the everyday step, the one you use morning after morning.
 
-**The splurge:** [Clinique All About Eyes Lightweight Eye Cream with Vitamin C](https://www.amazon.com/dp/B000OUTR32?tag=creativedi03c-20) is a long-standing name from a brand known for simple, fragrance-conscious skincare. The listing calls it lightweight and mentions vitamin C, which makes it a natural fit for a morning routine.
+**The splurge:** [Clinique All About Eyes Lightweight Eye Cream with Vitamin C](https://link.amazon/B06eJwCso) is a long-standing name from a brand known for simple, fragrance-conscious skincare. The listing calls it lightweight and mentions vitamin C, which makes it a natural fit for a morning routine.
 
-**The everyday:** [CeraVe Eye Repair Cream](https://www.amazon.com/dp/B00JJPMXDO?tag=creativedi03c-20) is listed with hyaluronic acid, niacinamide and a marine botanical complex, as an oil-free, ophthalmologist-tested formula in a 0.5 ounce tube. It is a drugstore staple that many beauty editors recommend as a simple, dependable choice.
+**The everyday:** [CeraVe Eye Repair Cream](https://link.amazon/B0cdWNepp) is listed with hyaluronic acid, niacinamide and a marine botanical complex, as an oil-free, ophthalmologist-tested formula in a 0.5 ounce tube. It is a drugstore staple that many beauty editors recommend as a simple, dependable choice.
 
 Pick Clinique if you enjoy a polished vanity staple and a silky feel. Pick CeraVe if you want a sensible, no-nonsense tube that does its job quietly.
 
@@ -60,9 +60,9 @@ Pick Clinique if you enjoy a polished vanity staple and a silky feel. Pick CeraV
 
 Cold air and indoor heating can leave the skin around your eyes feeling thirsty. A gel-cream is the sweet spot: richer than a watery gel, but not as heavy as a night balm. It is a good one to pat in before bed.
 
-**The splurge:** [Estée Lauder Advanced Night Repair Eye Supercharged Gel-Cream](https://www.amazon.com/dp/B0CGT5F8KL?tag=creativedi03c-20) is the brand's gel-cream for the eye area, built around its well-known night repair complex. It is the kind of product that looks lovely in a bedside drawer.
+**The splurge:** [Estée Lauder Advanced Night Repair Eye Supercharged Gel-Cream](https://link.amazon/B00VhvpGo) is the brand's gel-cream for the eye area, built around its well-known night repair complex. It is the kind of product that looks lovely in a bedside drawer.
 
-**The everyday:** [Neutrogena Hydro Boost Hydrating Gel Eye Cream](https://www.amazon.com/dp/B01MRO5U19?tag=creativedi03c-20) is listed with hyaluronic acid as an oil-free, dye-free and fragrance-free water gel in a 0.5 fluid ounce size. It is a budget-friendly, cushiony option that suits anyone who loves a bouncy gel texture.
+**The everyday:** [Neutrogena Hydro Boost Hydrating Gel Eye Cream](https://link.amazon/B0fDXhRNF) is listed with hyaluronic acid as an oil-free, dye-free and fragrance-free water gel in a 0.5 fluid ounce size. It is a budget-friendly, cushiony option that suits anyone who loves a bouncy gel texture.
 
 Pick Estée Lauder if you want one jar to feel special about. Pick Neutrogena if you want a gentle, hydrating gel you can use freely.
 
@@ -72,9 +72,9 @@ Pick Estée Lauder if you want one jar to feel special about. Pick Neutrogena if
 
 Caffeine is a favorite ingredient in under eye products, and a roller makes it feel fun. A cool metal ball glides over the skin, and the gentle massage is one of the most satisfying things you can do to wake up your face before a long day.
 
-**The splurge:** [Kiehl's Avocado Eye Cream](https://www.amazon.com/dp/B008KMZ8FC?tag=creativedi03c-20) is listed as a daily under eye cream with caffeine. It is a creamy, classic formula from a pharmacy-style brand with a loyal following.
+**The splurge:** [Kiehl's Avocado Eye Cream](https://link.amazon/B06YLAg3n) is listed as a daily under eye cream with caffeine. It is a creamy, classic formula from a pharmacy-style brand with a loyal following.
 
-**The everyday:** [SpaLife Caffeine Eye Roller](https://www.amazon.com/dp/B0HFKGHJQ1?tag=creativedi03c-20) is listed as a caffeine eye roller, and it is the playful, easy-to-toss-in-your-bag version of this step. It suits anyone who loves the cool-roller ritual.
+**The everyday:** [SpaLife Caffeine Eye Roller](https://link.amazon/B04Cf24qt) is listed as a caffeine eye roller, and it is the playful, easy-to-toss-in-your-bag version of this step. It suits anyone who loves the cool-roller ritual.
 
 Pick Kiehl's if you want a rich, comforting cream with a trusted name. Pick SpaLife if you would rather have a roller you can use at your desk, in the car or before you walk into the party.
 
