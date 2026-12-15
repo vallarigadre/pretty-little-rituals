@@ -364,7 +364,7 @@ ${site.pinterestVerification ? `<meta name="p:domain_verify" content="${esc(site
 ${jsonld}
 ${/^G-[A-Z0-9]+$/.test(site.googleAnalyticsId || "") ? `<script async src="https://www.googletagmanager.com/gtag/js?id=${site.googleAnalyticsId}"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","${site.googleAnalyticsId}");
-document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a.shop-link");if(a)gtag("event","affiliate_click",{link_url:a.href,link_text:(a.textContent||"").trim().slice(0,100)});});</script>` : ""}
+document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]");if(a&&/amazon\.com|amzn\.to|a\.co\/|link\.amazon/.test(a.href))gtag("event","affiliate_click",{link_url:a.href,link_text:(a.textContent||"").trim().slice(0,100)});});</script>` : ""}
 ${noindex || !site.stats ? "" : `<script defer src="/t.js?v=${T_VERSION}"></script>`}
 ${site.cloudflareAnalyticsToken ? `<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "${esc(site.cloudflareAnalyticsToken)}"}'></script>` : ""}
 </head>
