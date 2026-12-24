@@ -32,9 +32,9 @@ How to apply it: hold the pencil flat and wiggle it along the root of your upper
 
 ![A close-up of an eye with black kohl smudged softly along the upper and lower lash line](/images/dark-romantic-holiday-makeup-splurge-or-save-5.jpg)
 
-**The splurge:** [Charlotte Tilbury Rock 'N' Kohl Eyeliner in Bedroom Black](https://link.amazon/B0gErjSwz) is a waterproof pencil with a precision smudger tip built in. The listing describes an enhanced kajal formula made for sultry, smoky eyes, and the shade name tells you exactly what mood it is going for.
+**The splurge:** [Charlotte Tilbury Rock 'N' Kohl Eyeliner in Bedroom Black](https://link.amazon/B0gErjSwz) is a waterproof pencil with a precision smudger tip built in. The listing describes an enhanced kajal formula made for sultry, smoky eyes, and the shade name tells you exactly what mood it is going for. {asin:B0FGDVLLW9}
 
-**The everyday:** [Rimmel London Scandaleyes Waterproof Kohl Kajal Eyeliner in Black](https://link.amazon/B0fE9saPk) is a long-standing drugstore favorite with a rich, intense black. It is listed as long-wearing and smudge-proof, so blend it quickly right after you apply it, then let it lock in place for the night.
+**The everyday:** [Rimmel London Scandaleyes Waterproof Kohl Kajal Eyeliner in Black](https://link.amazon/B0fE9saPk) is a long-standing drugstore favorite with a rich, intense black. It is listed as long-wearing and smudge-proof, so blend it quickly right after you apply it, then let it lock in place for the night. {asin:B07226J5QV}
 
 Pick Rock 'N' Kohl if you want the smudger tip and a slightly more luxurious pencil to keep in your bag. Pick Scandaleyes if you go through liner fast or want to try the look before committing.
 
@@ -46,9 +46,9 @@ How to apply it: sweep a mid-tone shade over the lid with a fluffy brush. Press 
 
 ![Close-up of eyes with plum and wine eyeshadow blended over smudged kohl, shimmer catching candlelight](/images/dark-romantic-holiday-makeup-splurge-or-save-6.jpg)
 
-**The splurge:** [Charlotte Tilbury Luxury Palette Eyeshadow in The Vintage Vamp](https://link.amazon/B0dvnZ4hQ) is a quad of four complementary shades in shimmer, metallic and satin matte finishes. As the name suggests, it is built around deep, vampy tones, and the four pans are laid out so you can create a full look without guessing which shade goes where.
+**The splurge:** [Charlotte Tilbury Luxury Palette Eyeshadow in The Vintage Vamp](https://link.amazon/B0dvnZ4hQ) is a quad of four complementary shades in shimmer, metallic and satin matte finishes. As the name suggests, it is built around deep, vampy tones, and the four pans are laid out so you can create a full look without guessing which shade goes where. {asin:B01M0UT06E}
 
-**The everyday:** [Maybelline Eyeshadow Palette in The Burgundy Bar](https://link.amazon/B0dK2OnTV) gathers a range of burgundy, wine and berry shades in one compact. It gives you more colors to play with, which suits anyone who likes to experiment with how dark to go.
+**The everyday:** [Maybelline Eyeshadow Palette in The Burgundy Bar](https://link.amazon/B0dK2OnTV) gathers a range of burgundy, wine and berry shades in one compact. It gives you more colors to play with, which suits anyone who likes to experiment with how dark to go. {asin:B079JLPZMG}
 
 Choose The Vintage Vamp if you want a small, edited quad that you can use without thinking. Choose The Burgundy Bar if you want lots of options in the same color family.
 
@@ -62,9 +62,9 @@ How to apply it: outline your lips with light, feathery strokes, then fill them 
 
 ![Close-up of lips filled in with a deep berry lip liner, the edge softly blurred](/images/dark-romantic-holiday-makeup-splurge-or-save-7.jpg)
 
-**The splurge:** [Charlotte Tilbury Lip Cheat Lip Liner in Berry Naughty](https://link.amazon/B096PwBml) is a creamy pencil enriched with jojoba oil and hyaluronic acid. The listing describes it as waterproof, smudge-proof and transfer-proof, which is exactly what you want under a dark color at a party.
+**The splurge:** [Charlotte Tilbury Lip Cheat Lip Liner in Berry Naughty](https://link.amazon/B096PwBml) is a creamy pencil enriched with jojoba oil and hyaluronic acid. The listing describes it as waterproof, smudge-proof and transfer-proof, which is exactly what you want under a dark color at a party. {asin:B0FGFHJ78R}
 
-**The everyday:** [NYX Professional Makeup Slim Lip Pencil in Burgundy](https://link.amazon/B02uhd1om) is a creamy, long-lasting liner that has been a makeup bag staple for years. Burgundy is a true deep wine that works with almost any dark lipstick.
+**The everyday:** [NYX Professional Makeup Slim Lip Pencil in Burgundy](https://link.amazon/B02uhd1om) is a creamy, long-lasting liner that has been a makeup bag staple for years. Burgundy is a true deep wine that works with almost any dark lipstick. {asin:B002R23DOE}
 
 Choose Lip Cheat if you want the longest-wearing base and plan to wear dark lips often this season. Choose the NYX pencil if you want a reliable liner to keep in every bag.
 
@@ -76,9 +76,9 @@ How to apply it: apply lipstick straight from the bullet over your liner, then b
 
 ![Swatches of deep plum and black cherry lipstick, a berry lip liner stroke and a glossy berry gloss on warm white paper](/images/dark-romantic-holiday-makeup-splurge-or-save-3.jpg)
 
-**The splurge:** [Estée Lauder Pure Color Long Lasting Cream Lipstick in Insolent Plum](https://link.amazon/B0j6IpcZu) is a rich cream lipstick in a deep plum shade, in Estée Lauder's signature gold case. A dark lipstick is something you use a little at a time, so one bullet tends to last through many holiday seasons.
+**The splurge:** [Estée Lauder Pure Color Long Lasting Cream Lipstick in Insolent Plum](https://link.amazon/B0j6IpcZu) is a rich cream lipstick in a deep plum shade, in Estée Lauder's signature gold case. A dark lipstick is something you use a little at a time, so one bullet tends to last through many holiday seasons. {asin:B0C637T4T5}
 
-**The everyday:** [Revlon Super Lustrous Lipstick in 477 Black Cherry](https://link.amazon/B04OIpvtW) is one of the most famous dark drugstore lipsticks, a deep cherry red with a creamy finish. It has been a cult shade for decades and fits the look perfectly.
+**The everyday:** [Revlon Super Lustrous Lipstick in 477 Black Cherry](https://link.amazon/B04OIpvtW) is one of the most famous dark drugstore lipsticks, a deep cherry red with a creamy finish. It has been a cult shade for decades and fits the look perfectly. {asin:B001G7PJH0}
 
 Choose Insolent Plum if you love a beautiful case and want a cooler, purple-leaning dark lip. Choose Black Cherry if you prefer a warmer wine red or want a dark lip you will not mind losing in a coat pocket.
 
@@ -92,9 +92,9 @@ How to apply it: add gloss to the center of your top and bottom lips only, then 
 
 ![Close-up of a deep wine lip topped with glossy berry gloss, catching warm candlelight](/images/dark-romantic-holiday-makeup-splurge-or-save-8.jpg)
 
-**The splurge:** [Lancôme Juicy Tubes Hydrating Lip Gloss in 15 Berry Bisou](https://link.amazon/B0dcpIUaL) brings back one of the most nostalgic glosses of all, now described as hydrating, in a berry shade that layers well over plum and wine lipsticks. It also works alone for an easy, day-friendly version of the look.
+**The splurge:** [Lancôme Juicy Tubes Hydrating Lip Gloss in 15 Berry Bisou](https://link.amazon/B0dcpIUaL) brings back one of the most nostalgic glosses of all, now described as hydrating, in a berry shade that layers well over plum and wine lipsticks. It also works alone for an easy, day-friendly version of the look. {asin:B0GQD9BZ98}
 
-**The everyday:** [NYX Professional Makeup Fat Oil Lip Drip in That's Chic](https://link.amazon/B03Leg47V) is a moisturizing lip oil gloss with a tinted, vegan formula. That's Chic is a deep berry, so it adds color as well as shine, and it can stand in for lipstick on lazier nights.
+**The everyday:** [NYX Professional Makeup Fat Oil Lip Drip in That's Chic](https://link.amazon/B03Leg47V) is a moisturizing lip oil gloss with a tinted, vegan formula. That's Chic is a deep berry, so it adds color as well as shine, and it can stand in for lipstick on lazier nights. {asin:B0BL8HQNTP}
 
 Choose Juicy Tubes if you want a classic glossy finish and a little nostalgia in your bag. Choose Fat Oil Lip Drip if you prefer an oil texture that feels lighter on the lips.
 

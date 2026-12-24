@@ -26,9 +26,9 @@ Vanilla is the heart of the gourmand world. The modern versions are less like a 
 
 How to wear it: start with one spray on the chest and one on each wrist. Sweet scents bloom on warm skin, so a light hand goes a long way.
 
-**The splurge:** [Yves Saint Laurent Libre Vanille Couture Eau de Parfum](https://www.amazon.com/dp/B0HQ1NMQK3?tag=creativedi03c-20) is a designer eau de parfum from a house known for polished, fashionable bottles, and the name puts vanilla front and center. It is the pick for someone who wants a vanilla with a luxe, grown-up feel.
+**The splurge:** [Yves Saint Laurent Libre Vanille Couture Eau de Parfum](https://www.amazon.com/dp/B0HQ1NMQK3?tag=creativedi03c-20) is a designer eau de parfum from a house known for polished, fashionable bottles, and the name puts vanilla front and center. It is the pick for someone who wants a vanilla with a luxe, grown-up feel. {asin:B0HQ1NMQK3}
 
-**The everyday:** [Aubusson Parfums Vanilla Silk Eau de Parfum](https://www.amazon.com/dp/B0FX5NWM7L?tag=creativedi03c-20) is listed as a 3.4 fluid ounce eau de parfum for women, so you get a generous bottle of a soft vanilla for daily wear.
+**The everyday:** [Aubusson Parfums Vanilla Silk Eau de Parfum](https://www.amazon.com/dp/B0FX5NWM7L?tag=creativedi03c-20) is listed as a 3.4 fluid ounce eau de parfum for women, so you get a generous bottle of a soft vanilla for daily wear. {asin:B0FX5NWM7L}
 
 Pick the Saint Laurent if you want one special vanilla for evenings and gifts. Pick the Aubusson if you like to spritz often and want a big bottle.
 
@@ -40,9 +40,9 @@ Pistachio is the scent everyone is searching for. It reads as creamy, slightly s
 
 How to wear it: pistachio loves a woody or musky partner, so layer it over a clean, simple body lotion instead of another sweet one.
 
-**The splurge:** [DKNY Be Delicious Latte Pistachio Eau de Parfum](https://www.amazon.com/dp/B0GF4Y72LR?tag=creativedi03c-20) is a 1.7 fluid ounce designer bottle with the trend note right in the name. It is the easy way to try pistachio from a well-known fashion house.
+**The splurge:** [DKNY Be Delicious Latte Pistachio Eau de Parfum](https://www.amazon.com/dp/B0GF4Y72LR?tag=creativedi03c-20) is a 1.7 fluid ounce designer bottle with the trend note right in the name. It is the easy way to try pistachio from a well-known fashion house. {asin:B0GF4Y72LR}
 
-**The everyday:** [ETLEÉ The Pistachio Eau de Parfum](https://www.amazon.com/dp/B0FH39W1KK?tag=creativedi03c-20) is listed as a 1.01 ounce gourmand floral with vanilla, amber, musk, sandalwood and coconut, made to be layered. The small bottle is a low-risk way to test the trend.
+**The everyday:** [ETLEÉ The Pistachio Eau de Parfum](https://www.amazon.com/dp/B0FH39W1KK?tag=creativedi03c-20) is listed as a 1.01 ounce gourmand floral with vanilla, amber, musk, sandalwood and coconut, made to be layered. The small bottle is a low-risk way to test the trend. {asin:B0FH39W1KK}
 
 Pick the DKNY if you want a recognizable designer name on the vanity. Pick the ETLEÉ if you want to experiment with layering and keep it affordable.
 
@@ -52,9 +52,9 @@ Honey scents are golden, warm and a bit skin-like. They show up in everything fr
 
 How to wear it: honey works well on pulse points and the base of the throat, where warmth helps it glow.
 
-**The splurge:** [Jean Paul Gaultier Scandal Eau de Parfum](https://www.amazon.com/dp/B0GTL62T2G?tag=creativedi03c-20) is listed as a long-lasting gourmand chypre with gardenia, honey and patchouli, in a 1.7 ounce designer bottle. It is a bolder, more sensual take on honey.
+**The splurge:** [Jean Paul Gaultier Scandal Eau de Parfum](https://www.amazon.com/dp/B0GTL62T2G?tag=creativedi03c-20) is listed as a long-lasting gourmand chypre with gardenia, honey and patchouli, in a 1.7 ounce designer bottle. It is a bolder, more sensual take on honey. {asin:B0GTL62T2G}
 
-**The everyday:** [Michael Malul Rose + Honey Eau de Parfum for Women](https://www.amazon.com/dp/B0BYGB8FDC?tag=creativedi03c-20) is listed as a 100 ml eau de parfum, and the name tells you the idea: a floral rose paired with honey. It is a softer, prettier route.
+**The everyday:** [Michael Malul Rose + Honey Eau de Parfum for Women](https://www.amazon.com/dp/B0BYGB8FDC?tag=creativedi03c-20) is listed as a 100 ml eau de parfum, and the name tells you the idea: a floral rose paired with honey. It is a softer, prettier route. {asin:B0BYGB8FDC}
 
 Pick the Gaultier if you want honey with attitude and a statement bottle. Pick the Michael Malul if you prefer a gentle floral sweetness for every day.
 
@@ -64,9 +64,9 @@ This is the original gourmand mood: warm, toasty and sweet, like something just 
 
 How to wear it: caramel and praline scents can feel heavy, so wear them in cooler weather and keep to one or two sprays.
 
-**The splurge:** [Mugler Angel Eau de Parfum](https://www.amazon.com/dp/B0083MONTG?tag=creativedi03c-20) is listed as an ambery and woody women's perfume with bergamot, praline and patchouli, in a 1.6 ounce bottle. It is a classic that helped define the gourmand style.
+**The splurge:** [Mugler Angel Eau de Parfum](https://www.amazon.com/dp/B0083MONTG?tag=creativedi03c-20) is listed as an ambery and woody women's perfume with bergamot, praline and patchouli, in a 1.6 ounce bottle. It is a classic that helped define the gourmand style. {asin:B0083MONTG}
 
-**The everyday:** [Lattafa Eclaire Eau de Parfum](https://www.amazon.com/dp/B0D5JKMCJM?tag=creativedi03c-20) is a 3.4 ounce eau de parfum from Lattafa, a value house that has grown fast on Amazon, and listings describe it as a sweet vanilla and caramel scent with a floral touch.
+**The everyday:** [Lattafa Eclaire Eau de Parfum](https://www.amazon.com/dp/B0D5JKMCJM?tag=creativedi03c-20) is a 3.4 ounce eau de parfum from Lattafa, a value house that has grown fast on Amazon, and listings describe it as a sweet vanilla and caramel scent with a floral touch. {asin:B0D5JKMCJM}
 
 Pick the Mugler if you want an iconic bottle with a deep, long-loved scent. Pick the Lattafa if you want a similar warm, sweet mood in a bigger bottle.
 

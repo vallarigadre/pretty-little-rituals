@@ -24,9 +24,9 @@ Below are three scent moods, each with a luxury set and an everyday set that lan
 
 This is the gift for the woman who loves a beautiful bottle and likes to know the name behind the scent. A designer mini set feels like a tiny perfume wardrobe.
 
-**The splurge:** [Yves Saint Laurent Perfume Miniatures Travel Set for Women](https://link.amazon/B0gsszMcw) brings together four of the house's best-known scents, Opium, Paris, Black Opium and Mon Paris, in 7.5 ml minis. That range runs from spicy and dramatic to romantic floral to coffee and vanilla, so she can try four very different YSL moods side by side. It's the kind of set that looks lovely lined up on a vanity long after the holidays.
+**The splurge:** [Yves Saint Laurent Perfume Miniatures Travel Set for Women](https://link.amazon/B0gsszMcw) brings together four of the house's best-known scents, Opium, Paris, Black Opium and Mon Paris, in 7.5 ml minis. That range runs from spicy and dramatic to romantic floral to coffee and vanilla, so she can try four very different YSL moods side by side. It's the kind of set that looks lovely lined up on a vanity long after the holidays. {asin:B081D62QLQ}
 
-**The everyday:** [Ariana Grande Deluxe Mini Gift Set](https://link.amazon/B0bS72Ybg) is a three piece set of deluxe minis from a fragrance line that's known for sweet, cozy and playful scents, with Cloud as its best-known bottle. It's a fun, approachable way to explore a whole line, and the minis are easy to toss in a gym bag or a desk drawer.
+**The everyday:** [Ariana Grande Deluxe Mini Gift Set](https://link.amazon/B0bS72Ybg) is a three piece set of deluxe minis from a fragrance line that's known for sweet, cozy and playful scents, with Cloud as its best-known bottle. It's a fun, approachable way to explore a whole line, and the minis are easy to toss in a gym bag or a desk drawer. {asin:B0HBZ4SYXL}
 
 Choose YSL for the woman who already owns a few designer bottles and loves the ritual of perfume. Choose Ariana Grande for a younger sister, a friend who loves sweet scents, or anyone who's just starting to build a collection.
 
@@ -34,9 +34,9 @@ Choose YSL for the woman who already owns a few designer bottles and loves the r
 
 Gourmand scents, the ones built around notes like vanilla, caramel, praline and sweet florals, are still the biggest fragrance mood of the year. These sets are for the woman who loves a soft sweater, a latte and a scent people lean in to ask about.
 
-**The splurge:** [Carolina Herrera Good Girl Perfume Mini Set](https://link.amazon/B04j1BT2b) is a three piece collection with Good Girl, Good Girl Blush and Good Girl Blush Elixir in 0.24 oz minis. Each one comes in the brand's famous stiletto shaped bottle, which makes the set feel like a gift before it's even unwrapped. Good Girl is the darker, more evening scent of the trio, while the Blush versions lean softer and more floral, so she can match the bottle to the plan.
+**The splurge:** [Carolina Herrera Good Girl Perfume Mini Set](https://link.amazon/B04j1BT2b) is a three piece collection with Good Girl, Good Girl Blush and Good Girl Blush Elixir in 0.24 oz minis. Each one comes in the brand's famous stiletto shaped bottle, which makes the set feel like a gift before it's even unwrapped. Good Girl is the darker, more evening scent of the trio, while the Blush versions lean softer and more floral, so she can match the bottle to the plan. {asin:B0DVSNCC6R}
 
-**The everyday:** [Lattafa Yara Eau de Parfum Mini Collection](https://link.amazon/B0cJl4oRx) is a set of four 5 ml minis from Lattafa's Yara family, one of the most talked-about value fragrance lines on Amazon. Yara is loved for its creamy, sweet, powdery feel, and a mini collection lets her try the different versions before choosing a favorite. Middle Eastern houses like Lattafa have grown fast with US fragrance lovers for rich scents at an easier price.
+**The everyday:** [Lattafa Yara Eau de Parfum Mini Collection](https://link.amazon/B0cJl4oRx) is a set of four 5 ml minis from Lattafa's Yara family, one of the most talked-about value fragrance lines on Amazon. Yara is loved for its creamy, sweet, powdery feel, and a mini collection lets her try the different versions before choosing a favorite. Middle Eastern houses like Lattafa have grown fast with US fragrance lovers for rich scents at an easier price. {asin:B0HNH2TT3H}
 
 Pick Carolina Herrera if she loves a glamorous bottle and a polished, grown-up sweetness. Pick Lattafa if she loves trying new things and reviews matter more to her than labels.
 
@@ -46,9 +46,9 @@ Pick Carolina Herrera if she loves a glamorous bottle and a polished, grown-up s
 
 Not everyone wants a strong perfume. Perfume mists and body mists are lighter, easy to reapply, and perfect for layering, which is why scent layering keeps showing up on Pinterest and TikTok. A mini mist set is also a lovely gift for anyone who finds perfume too much.
 
-**The splurge:** [Sol de Janeiro Cheirosa Perfume Mist Discovery Set](https://link.amazon/B03abFG6y) includes minis of Cheirosa 62, 40 and 59. Cheirosa 62 is the brand's famous warm pistachio and salted caramel scent, and the set lets her compare it with two other signature Cheirosa scents. The mists can go on skin, hair or a scarf, and they layer easily with body cream for a scent that lingers softly.
+**The splurge:** [Sol de Janeiro Cheirosa Perfume Mist Discovery Set](https://link.amazon/B03abFG6y) includes minis of Cheirosa 62, 40 and 59. Cheirosa 62 is the brand's famous warm pistachio and salted caramel scent, and the set lets her compare it with two other signature Cheirosa scents. The mists can go on skin, hair or a scarf, and they layer easily with body cream for a scent that lingers softly. {asin:B0GTQS33Y7}
 
-**The everyday:** [Victoria's Secret Mist Collection 4 Piece Mini Mist Gift Set](https://link.amazon/B0cemjRPF) bundles four travel size fragrance mists in one box. Victoria's Secret mists are a long-time favorite for light, sweet, wear-anywhere scents, and the small size means she can keep one in every bag. It's a cheerful gift for teens, college students and coworkers alike.
+**The everyday:** [Victoria's Secret Mist Collection 4 Piece Mini Mist Gift Set](https://link.amazon/B0cemjRPF) bundles four travel size fragrance mists in one box. Victoria's Secret mists are a long-time favorite for light, sweet, wear-anywhere scents, and the small size means she can keep one in every bag. It's a cheerful gift for teens, college students and coworkers alike. {asin:B097BW8KN7}
 
 Choose Sol de Janeiro if she already loves scented body care and wants the "what are you wearing?" moment. Choose Victoria's Secret for a fun, low-pressure gift that fits almost anyone.
 

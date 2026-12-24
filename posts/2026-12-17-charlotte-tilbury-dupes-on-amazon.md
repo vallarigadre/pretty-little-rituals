@@ -26,9 +26,9 @@ This is the shade that started the dupe craze. A rosy, warm pink-nude lipstick f
 
 How to wear it: apply from the center of the lips outward, blot once and add a second layer if you want more color. A dab of balm underneath keeps the finish soft.
 
-**The splurge:** [Charlotte Tilbury Matte Revolution Lipstick in Pillow Talk](https://www.amazon.com/dp/B0FGDW5RLH?tag=creativedi03c-20) is listed as a long-lasting matte lipstick with buildable color and lip-loving ingredients, in a creamy, easy-to-blend formula. It is the shade people reach for when they want a polished, put-together lip.
+**The splurge:** [Charlotte Tilbury Matte Revolution Lipstick in Pillow Talk](https://www.amazon.com/dp/B0FGDW5RLH?tag=creativedi03c-20) is listed as a long-lasting matte lipstick with buildable color and lip-loving ingredients, in a creamy, easy-to-blend formula. It is the shade people reach for when they want a polished, put-together lip. {asin:B0FGDW5RLH}
 
-**The everyday:** [e.l.f. O Face Satin Lipstick in Dirty Talk](https://www.amazon.com/dp/B0BQQRWPLK?tag=creativedi03c-20) is described as a richly pigmented, creamy lipstick infused with jojoba, in a vegan and cruelty-free formula. It has a satin finish rather than a matte one, so it feels a little softer on the lips.
+**The everyday:** [e.l.f. O Face Satin Lipstick in Dirty Talk](https://www.amazon.com/dp/B0BQQRWPLK?tag=creativedi03c-20) is described as a richly pigmented, creamy lipstick infused with jojoba, in a vegan and cruelty-free formula. It has a satin finish rather than a matte one, so it feels a little softer on the lips. {asin:B0BQQRWPLK}
 
 Pick the Charlotte Tilbury lipstick if you want the matte, long-wear finish and a compact that feels special. Pick the e.l.f. one if you love the shade family but prefer a creamier, more comfortable satin lip.
 
@@ -38,9 +38,9 @@ A glow wand is the quickest way to look rested. A few dots on the tops of the ch
 
 How to wear it: tap two or three dots onto the high points of the face and blend with your fingertips, a sponge or a clean brush. Start small and add another layer if you want more.
 
-**The splurge:** [Charlotte Tilbury Pillow Talk Beauty Light Wand](https://www.amazon.com/dp/B09KCFDT3Q?tag=creativedi03c-20) is a liquid highlighter wand in a pink-champagne mood, sold in a light-to-medium shade. It is a favorite for anyone who likes a soft, flattering shimmer rather than a bold stripe.
+**The splurge:** [Charlotte Tilbury Pillow Talk Beauty Light Wand](https://www.amazon.com/dp/B09KCFDT3Q?tag=creativedi03c-20) is a liquid highlighter wand in a pink-champagne mood, sold in a light-to-medium shade. It is a favorite for anyone who likes a soft, flattering shimmer rather than a bold stripe. {asin:B09KCFDT3Q}
 
-**The everyday:** [e.l.f. Halo Glow Highlight Beauty Wand in Champagne Campaign](https://www.amazon.com/dp/B0C6V67KJW?tag=creativedi03c-20) is a liquid highlighter wand for luminous, glowing skin with a buildable formula, and it is vegan and cruelty-free. The champagne shade gives the same kind of warm, light-catching finish, and the buildable texture lets you control how much glow you wear.
+**The everyday:** [e.l.f. Halo Glow Highlight Beauty Wand in Champagne Campaign](https://www.amazon.com/dp/B0C6V67KJW?tag=creativedi03c-20) is a liquid highlighter wand for luminous, glowing skin with a buildable formula, and it is vegan and cruelty-free. The champagne shade gives the same kind of warm, light-catching finish, and the buildable texture lets you control how much glow you wear. {asin:B0C6V67KJW}
 
 Pick the Charlotte Tilbury wand if you want that signature pink-champagne shimmer and a more refined feel. Pick the e.l.f. wand if you want to try the wand trend, or if you want an easy glow to keep in a party bag.
 
@@ -52,9 +52,9 @@ A good pressed powder keeps the look fresh through a long evening. The best ones
 
 How to wear it: use a fluffy brush and press, rather than sweep, the powder onto the center of the face and anywhere that gets shiny. A light touch looks more natural than a heavy one.
 
-**The splurge:** [Charlotte Tilbury Airbrush Flawless Finish Setting Powder](https://www.amazon.com/dp/B07HRJX7ZN?tag=creativedi03c-20) is listed as a blurring and setting powder, a pore-blurring pressed powder that minimizes shine with a soft-focus finish. It comes in a compact that looks lovely on a vanity and is easy to tuck into a bag for touch-ups.
+**The splurge:** [Charlotte Tilbury Airbrush Flawless Finish Setting Powder](https://www.amazon.com/dp/B07HRJX7ZN?tag=creativedi03c-20) is listed as a blurring and setting powder, a pore-blurring pressed powder that minimizes shine with a soft-focus finish. It comes in a compact that looks lovely on a vanity and is easy to tuck into a bag for touch-ups. {asin:B07HRJX7ZN}
 
-**The everyday:** [e.l.f. Halo Glow Soft Focus Setting Powder](https://www.amazon.com/dp/B07ZR111LV?tag=creativedi03c-20) is described as silky and creating a soft glow without shine, smoothing the look of pores and lines. It is a loose powder in a vegan, cruelty-free formula, so it is a good choice if you like to bake or set under the eyes.
+**The everyday:** [e.l.f. Halo Glow Soft Focus Setting Powder](https://www.amazon.com/dp/B07ZR111LV?tag=creativedi03c-20) is described as silky and creating a soft glow without shine, smoothing the look of pores and lines. It is a loose powder in a vegan, cruelty-free formula, so it is a good choice if you like to bake or set under the eyes. {asin:B07ZR111LV}
 
 Pick the Charlotte Tilbury compact if you want a pressed powder for touch-ups on the go. Pick the e.l.f. powder if you prefer a loose powder and want a glowier, less matte finish.
 
@@ -66,9 +66,9 @@ Setting spray is the finishing step, and it is the one that does the most to mak
 
 How to wear it: hold the bottle at arm's length, close your eyes and mist in an X and a T across the face. Let it dry before you touch your face.
 
-**The splurge:** [Charlotte Tilbury Airbrush Flawless Setting Spray in the hydrating formula](https://www.amazon.com/dp/B08FF2ZH33?tag=creativedi03c-20) is listed as a 1.1 fluid ounce hydrating setting spray, a handy travel-friendly size. The small bottle is a nice gift or a way to try the product before you commit to a larger size.
+**The splurge:** [Charlotte Tilbury Airbrush Flawless Setting Spray in the hydrating formula](https://www.amazon.com/dp/B08FF2ZH33?tag=creativedi03c-20) is listed as a 1.1 fluid ounce hydrating setting spray, a handy travel-friendly size. The small bottle is a nice gift or a way to try the product before you commit to a larger size. {asin:B08FF2ZH33}
 
-**The everyday:** [e.l.f. Power Grip Dewy Setting Spray](https://www.amazon.com/dp/B0CXQR14J3?tag=creativedi03c-20) is described as a hydrating mist with a dewy glow finish, with hyaluronic acid in the listing. It is a full-size spray that suits anyone who wants a glowy finish for every day.
+**The everyday:** [e.l.f. Power Grip Dewy Setting Spray](https://www.amazon.com/dp/B0CXQR14J3?tag=creativedi03c-20) is described as a hydrating mist with a dewy glow finish, with hyaluronic acid in the listing. It is a full-size spray that suits anyone who wants a glowy finish for every day. {asin:B0CXQR14J3}
 
 Pick the Charlotte Tilbury spray if you want a mini to tuck into an evening bag. Pick the e.l.f. spray if you like a dewy finish and plan to use a lot of it.
 
@@ -78,9 +78,9 @@ A good mascara can do more for a face than almost any other product, and it is a
 
 How to wear it: wiggle the wand at the lash roots, then pull through to the tips. Add a second coat on the outer lashes for a more lifted look.
 
-**The splurge:** [Charlotte Tilbury Pillow Talk Push Up Lashes in Super Black](https://www.amazon.com/dp/B08H5VGLZC?tag=creativedi03c-20) is listed as a lengthening mascara with a 24-hour vertical lift effect for volume, length and definition, in a smudge-proof formula. It is a good pick if you want a dramatic, lifted lash for evenings.
+**The splurge:** [Charlotte Tilbury Pillow Talk Push Up Lashes in Super Black](https://www.amazon.com/dp/B08H5VGLZC?tag=creativedi03c-20) is listed as a lengthening mascara with a 24-hour vertical lift effect for volume, length and definition, in a smudge-proof formula. It is a good pick if you want a dramatic, lifted lash for evenings. {asin:B08H5VGLZC}
 
-**The everyday:** [L'Oreal Paris Voluminous Lash Paradise Mascara in Blackest Black](https://www.amazon.com/dp/B06XF2TR11?tag=creativedi03c-20) is described as giving voluptuous volume and intense length with feathery soft, full lashes and no flaking, smudging or clumping. It is a classic for a reason, and it is easy to find and replace.
+**The everyday:** [L'Oreal Paris Voluminous Lash Paradise Mascara in Blackest Black](https://www.amazon.com/dp/B06XF2TR11?tag=creativedi03c-20) is described as giving voluptuous volume and intense length with feathery soft, full lashes and no flaking, smudging or clumping. It is a classic for a reason, and it is easy to find and replace. {asin:B06XF2TR11}
 
 Pick the Charlotte Tilbury mascara if you want a lifted, defined lash for special occasions. Pick the L'Oreal one if you want a softer, fluffier finish for everyday wear.
 

@@ -26,9 +26,9 @@ Everything below is described from the Amazon listings, so read each listing for
 
 This is the one filling social feeds. A hydrogel mask is a jelly-like sheet that you smooth over clean skin before bed, and the collagen versions are popular because they feel cool, glossy and a little bit dramatic. It is also the easiest way to turn bedtime into a ritual.
 
-**The everyday:** [BIODANCE Bio-Collagen Real Deep Mask](https://link.amazon/B088nEJAm) is listed as a hydrating overnight hydrogel face mask, sold in a pack of single-use sheets. The listing describes it as made for plumping and elasticity, and it is the mask most people mean when they say they bought the viral collagen mask.
+**The everyday:** [BIODANCE Bio-Collagen Real Deep Mask](https://link.amazon/B088nEJAm) is listed as a hydrating overnight hydrogel face mask, sold in a pack of single-use sheets. The listing describes it as made for plumping and elasticity, and it is the mask most people mean when they say they bought the viral collagen mask. {asin:B0B2RM68G2}
 
-**The splurge:** [ELEMIS Pro-Collagen Overnight Matrix](https://link.amazon/B0hWSO338) is a 50 ml overnight treatment from a spa brand known for its collagen line. It is a jar rather than a sheet, so it feels more like a very elegant night cream than a mask you peel off.
+**The splurge:** [ELEMIS Pro-Collagen Overnight Matrix](https://link.amazon/B0hWSO338) is a 50 ml overnight treatment from a spa brand known for its collagen line. It is a jar rather than a sheet, so it feels more like a very elegant night cream than a mask you peel off. {asin:B07B6XX2RH}
 
 **Authenticity tip:** for luxury skincare on Amazon, check that the listing says ships from and sold by Amazon, or by the official brand store.
 
@@ -40,9 +40,9 @@ Pick Biodance if you want the viral, fun-to-use version and like single-use shee
 
 If your winter skin mostly wants water, a gel-style sleeping mask is the lighter route. It feels fresh and slightly cooling, it sinks in quickly, and it is a nice choice for anyone who finds heavy night creams too much.
 
-**The splurge:** [LANEIGE Water Sleeping Mask](https://link.amazon/B06ThwXHq) is the classic Korean overnight mask, listed with squalane and a probiotic-derived complex and described as a hydrating mask for glowing-looking skin and barrier support. It is a prestige K-beauty name that you will see on a lot of bedside tables.
+**The splurge:** [LANEIGE Water Sleeping Mask](https://link.amazon/B06ThwXHq) is the classic Korean overnight mask, listed with squalane and a probiotic-derived complex and described as a hydrating mask for glowing-looking skin and barrier support. It is a prestige K-beauty name that you will see on a lot of bedside tables. {asin:B09HN8JBFP}
 
-**The everyday:** [SKIN1004 Hyalu-Cica Sleeping Pack](https://link.amazon/B01WZF7L1) is listed with hyaluronic acid and centella, in a 3.38 fluid ounce jar, and made for overnight hydration. It is a generous size for a budget-friendly pick, which suits anyone who wants to use it most nights.
+**The everyday:** [SKIN1004 Hyalu-Cica Sleeping Pack](https://link.amazon/B01WZF7L1) is listed with hyaluronic acid and centella, in a 3.38 fluid ounce jar, and made for overnight hydration. It is a generous size for a budget-friendly pick, which suits anyone who wants to use it most nights. {asin:B093K6F5ZD}
 
 Pick Laneige if you like a recognizable favorite and a texture that feels cool and bouncy. Pick SKIN1004 if you would like a bigger jar and a calm, simple formula for everyday use.
 
@@ -50,9 +50,9 @@ Pick Laneige if you like a recognizable favorite and a texture that feels cool a
 
 On the coldest nights, a richer mask feels more comforting. This style sits somewhere between a night cream and a mask, with a plush texture that makes your skin feel looked after.
 
-**The splurge:** [Summer Fridays Jet Lag Mask](https://link.amazon/B08p6Z7i2) is listed as a hydrating overnight face mask that works as a moisturizer and eye cream, with hyaluronic acid, niacinamide and antioxidants, in a 2.25 ounce size. It is a pretty, giftable jar that also happens to be multitasking.
+**The splurge:** [Summer Fridays Jet Lag Mask](https://link.amazon/B08p6Z7i2) is listed as a hydrating overnight face mask that works as a moisturizer and eye cream, with hyaluronic acid, niacinamide and antioxidants, in a 2.25 ounce size. It is a pretty, giftable jar that also happens to be multitasking. {asin:B09FYCGF57}
 
-**The everyday:** [COSRX Ultimate Nourishing Rice Overnight Spa Mask](https://link.amazon/B0iE2jOLN) is listed with niacinamide, in a 2.02 fluid ounce jar. It is a long-standing Korean favorite for a soft, cushiony overnight layer, and a budget-friendly way to try the cream-mask style.
+**The everyday:** [COSRX Ultimate Nourishing Rice Overnight Spa Mask](https://link.amazon/B0iE2jOLN) is listed with niacinamide, in a 2.02 fluid ounce jar. It is a long-standing Korean favorite for a soft, cushiony overnight layer, and a budget-friendly way to try the cream-mask style. {asin:B01N13W31F}
 
 Pick Summer Fridays if you want a jar that looks as good as it feels and doubles as a travel-friendly staple. Pick COSRX if you want the rich, comforting effect without spending much.
 
@@ -62,9 +62,9 @@ Pick Summer Fridays if you want a jar that looks as good as it feels and doubles
 
 Honey and propolis are a classic Korean pairing for a dewy, nourished look, and they suit anyone who wants their overnight mask to feel a bit more like a treatment. It is a very winter kind of texture, with a golden, slightly tacky feel that settles overnight.
 
-**The splurge:** [Sulwhasoo Overnight Recharging Sleeping Mask](https://link.amazon/B07nmgCg7) comes from a heritage Korean beauty house known for its herbal approach to skincare. It is a luxury sleeping mask for anyone who likes a prestige bedtime ritual.
+**The splurge:** [Sulwhasoo Overnight Recharging Sleeping Mask](https://link.amazon/B07nmgCg7) comes from a heritage Korean beauty house known for its herbal approach to skincare. It is a luxury sleeping mask for anyone who likes a prestige bedtime ritual. {asin:B09P55992Y}
 
-**The everyday:** [COSRX Propolis Honey Overnight Mask](https://link.amazon/B066VvI2C) is listed with 87% propolis extract, in a 2.03 fluid ounce jar. It is a cult favorite for a glowy, nourished feel, and a good place to start if you love the idea of a honey mask.
+**The everyday:** [COSRX Propolis Honey Overnight Mask](https://link.amazon/B066VvI2C) is listed with 87% propolis extract, in a 2.03 fluid ounce jar. It is a cult favorite for a glowy, nourished feel, and a good place to start if you love the idea of a honey mask. {asin:B08N3ZGYS8}
 
 Pick Sulwhasoo if you want a luxurious bedtime moment with a heritage brand. Pick COSRX if you want the honey glow look for far less.
 

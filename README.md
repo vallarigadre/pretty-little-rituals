@@ -115,3 +115,6 @@ Each post already gets a meta description (the `description:` line), social prev
 2. Pinterest: in Pinterest business settings, claim the website with the HTML tag option and paste the code into the `pinterestVerification` line.
 
 Write a description of 140 to 160 characters that uses the phrase people search for (for example "how to decorate with plaid").
+
+### Amazon product photos (Dec 2026)
+End every "**The splurge:**" and "**The everyday:**" paragraph with the product's ASIN as `{asin:B0XXXXXXXX}` (the 10-character ID from its amazon.com/dp/ link). The site hides the token and shows the official Amazon product photo beside the pick, loaded in the browser through /api/covers (Amazon Creators API, refreshed within 24 hours). Keep the token when swapping in SiteStripe links, because link.amazon links don't carry the ASIN. Never download Amazon images into the site.

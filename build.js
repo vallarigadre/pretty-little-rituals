@@ -96,16 +96,33 @@ function inlinePhotos(html) {
 // "**The splurge:** ..." and "**The everyday:** ..." paragraphs become labelled pick cards.
 // A product photo written at the start of a pick (![alt](/images/x.jpg)) shows as a small photo
 // beside the text once the file is in static/images, and stays hidden until then.
+// Amazon product photos: a pick ending in {asin:B0XXXXXXXX} (or whose first link is an amazon.com/dp/ link)
+// gets the product's official Amazon image, loaded in the browser from /api/covers (Amazon Creators API).
+// Amazon's images are always shown straight from Amazon's servers, never saved into the site.
+const ASIN_TOKEN = /\s*\{asin:\s*([A-Z0-9]{10})\s*\}/i;
 function renderPicks(html) {
   return html.replace(/<p><strong>The (splurge|everyday):?<\/strong>:?\s*(?:<img src="(\/images\/[^"]+)" alt="([^"]*)"[^>]*>\s*)?([\s\S]*?)<\/p>/gi, (m, kind, src, alt, rest) => {
     const k = kind.toLowerCase();
+    let asin = "";
+    const tok = rest.match(ASIN_TOKEN);
+    if (tok) { asin = tok[1].toUpperCase(); rest = rest.replace(ASIN_TOKEN, ""); }
+    const first = rest.match(/<a href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/);
+    if (!asin && first) { const d = first[1].match(/amazon\.com\/(?:[^/]+\/)?dp\/([A-Z0-9]{10})/i); if (d) asin = d[1].toUpperCase(); }
     const photo = src && fs.existsSync(path.join(ROOT, "static", src));
     const text = `<span class="pick__label">The ${k}</span>${rest}`;
+    if (asin && first) {
+      const name = esc(first[2].replace(/<[^>]+>/g, "").trim());
+      const inner = photo ? `<img class="pick__img" src="${src}" alt="${alt}" loading="lazy" width="200" height="200">` : "";
+      const amz = `<a class="pick__amz" href="${first[1]}" rel="sponsored nofollow noopener" target="_blank" data-asin="${asin}" data-alt="${name}" aria-label="${name} on Amazon">${inner}</a>`;
+      return `<div class="pick pick--${k}${photo ? " pick--photo" : ""}"><p>${text}</p>${amz}</div>`;
+    }
     return photo
       ? `<div class="pick pick--${k} pick--photo"><img class="pick__img" src="${src}" alt="${alt}" loading="lazy" width="200" height="200"><p>${text}</p></div>`
       : `<p class="pick pick--${k}">${text}</p>`;
   });
 }
+
+function stripAsin(html) { return html.replace(/\s*\{asin:\s*[A-Z0-9]{10}\s*\}/gi, ""); }
 
 // Give every h2 an id so the Quick picks box can jump to it.
 function headingIds(html) {
@@ -183,7 +200,7 @@ function loadPosts() {
       const section = sectionFor(data.category || guessSection(body));
 
       body = stripEmDashes(body);
-      let html = headingIds(renderPicks(shopBlocks(renderProducts(inlinePhotos(processLinks(marked.parse(body)))), "post")))
+      let html = headingIds(stripAsin(renderPicks(shopBlocks(renderProducts(inlinePhotos(processLinks(marked.parse(body)))), "post"))))
         .replace(/^\s*<p><em>([^<]*Amazon Associate[^<]*)<\/em><\/p>/i, '<p class="disclosure">$1</p>');
       if (data.quickpicks !== false) html = quickPicks(html);
       const faqOut = faqBlock(html);
@@ -396,6 +413,7 @@ ${body}
     <p class="foot__fine">As an Amazon Associate I earn from qualifying purchases. &copy; ${new Date().getFullYear()} ${esc(site.name)}</p>
   </div>
 </footer>
+<script>(function(){var c=document.querySelectorAll(".pick__amz[data-asin]");if(!c.length||!window.fetch)return;var a=[];c.forEach(function(e){a.indexOf(e.dataset.asin)<0&&a.push(e.dataset.asin)});fetch("/api/covers?asins="+a.join(",")).then(function(r){return r.ok?r.json():{}}).then(function(m){c.forEach(function(e){var u=m[e.dataset.asin];if(!u)return;var i=new Image();i.onload=function(){i.className="pick__img pick__img--amz";i.alt=e.dataset.alt||"";i.width=200;i.height=200;e.innerHTML="";e.appendChild(i);e.parentNode.classList.add("pick--photo")};i.src=u})})["catch"](function(){})})();</script>
 </body>
 </html>`;
 }

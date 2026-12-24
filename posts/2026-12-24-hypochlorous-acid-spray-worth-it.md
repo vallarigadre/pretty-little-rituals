@@ -26,9 +26,9 @@ The honest part: dermatologists quoted in recent coverage describe it as well to
 
 This is the step everyone is asking about. A fine mist, a few sprays, and that is it. People tend to reach for it after a workout, after a long day in makeup, or when their skin feels a little cranky, and many keep a small bottle in the gym bag.
 
-**The splurge:** [Tower 28 SOS Daily Rescue Facial Spray](https://www.amazon.com/dp/B0B3S7HJ9L?tag=creativedi03c-20) is listed as a hypochlorous acid spray for sensitive skin, in a full-size 4 fluid ounce bottle. Tower 28 is the indie brand that helped make this category famous, and the spray is a cult favorite for a reason: the packaging is pretty, and the brand is known for keeping its formulas gentle.
+**The splurge:** [Tower 28 SOS Daily Rescue Facial Spray](https://www.amazon.com/dp/B0B3S7HJ9L?tag=creativedi03c-20) is listed as a hypochlorous acid spray for sensitive skin, in a full-size 4 fluid ounce bottle. Tower 28 is the indie brand that helped make this category famous, and the spray is a cult favorite for a reason: the packaging is pretty, and the brand is known for keeping its formulas gentle. {asin:B0B3S7HJ9L}
 
-**The everyday:** [e.l.f. SKIN Save Your Hypochlorous Mist](https://www.amazon.com/dp/B0GVG9FCQ8?tag=creativedi03c-20) is the budget-friendly way into the trend, from a brand that has made a name for accessible skincare. It is a simple mist, so it is an easy way to find out whether you like the habit before you invest.
+**The everyday:** [e.l.f. SKIN Save Your Hypochlorous Mist](https://www.amazon.com/dp/B0GVG9FCQ8?tag=creativedi03c-20) is the budget-friendly way into the trend, from a brand that has made a name for accessible skincare. It is a simple mist, so it is an easy way to find out whether you like the habit before you invest. {asin:B0GVG9FCQ8}
 
 Pick Tower 28 if you like a well-known name and a bottle that looks lovely on a shelf. Pick e.l.f. if you are simply curious and would rather keep the experiment small. Either way, use a spray labeled for facial skin, keep it out of your eyes, and follow the directions on the label.
 
@@ -36,9 +36,9 @@ Pick Tower 28 if you like a well-known name and a bottle that looks lovely on a 
 
 A calm routine starts with a cleanser that does not strip. If your skin is feeling sensitive in winter, this is the step worth getting right, because it happens twice a day.
 
-**The splurge:** [Clinique Take The Day Off Cleansing Balm](https://www.amazon.com/dp/B07F1LRBCF?tag=creativedi03c-20) is listed as a makeup remover balm, and it is the kind of cleanser that melts away a full party face in one go. The texture feels like a little spa moment at the end of a long night.
+**The splurge:** [Clinique Take The Day Off Cleansing Balm](https://www.amazon.com/dp/B07F1LRBCF?tag=creativedi03c-20) is listed as a makeup remover balm, and it is the kind of cleanser that melts away a full party face in one go. The texture feels like a little spa moment at the end of a long night. {asin:B07F1LRBCF}
 
-**The everyday:** [CeraVe Hydrating Facial Cleanser](https://www.amazon.com/dp/B01MSSDEPK?tag=creativedi03c-20) is listed as a gentle face cleanser with hyaluronic acid in a generous 16 ounce bottle. It is a drugstore staple that many people stay loyal to for years.
+**The everyday:** [CeraVe Hydrating Facial Cleanser](https://www.amazon.com/dp/B01MSSDEPK?tag=creativedi03c-20) is listed as a gentle face cleanser with hyaluronic acid in a generous 16 ounce bottle. It is a drugstore staple that many people stay loyal to for years. {asin:B01MSSDEPK}
 
 **Authenticity tip:** for luxury skincare on Amazon, check that the listing says ships from and sold by Amazon, or by the official brand store.
 
@@ -50,9 +50,9 @@ Pick Clinique if you wear a lot of makeup and love a balm. Pick CeraVe if you wa
 
 Not every mist needs to be a hypochlorous one. Sometimes you simply want something cool and refreshing, and a water mist is the easiest way to get it. This is the step that feels most like a treat.
 
-**The splurge:** [Dr. Barbara Sturm Hyaluronic Face Mist](https://www.amazon.com/dp/B0BB5TLDHG?tag=creativedi03c-20) is listed in a 1.69 fluid ounce bottle through Amazon Luxury. It is a pretty, giftable mist from a luxury skincare name, and the small size slips into a handbag.
+**The splurge:** [Dr. Barbara Sturm Hyaluronic Face Mist](https://www.amazon.com/dp/B0BB5TLDHG?tag=creativedi03c-20) is listed in a 1.69 fluid ounce bottle through Amazon Luxury. It is a pretty, giftable mist from a luxury skincare name, and the small size slips into a handbag. {asin:B0BB5TLDHG}
 
-**The everyday:** [La Roche-Posay Thermal Spring Water Face Mist](https://www.amazon.com/dp/B000V3O732?tag=creativedi03c-20) comes in a 10.1 ounce can and is listed as a hydrating spray with antioxidants. It is a long-time pharmacy favorite, and a big can lasts a long time.
+**The everyday:** [La Roche-Posay Thermal Spring Water Face Mist](https://www.amazon.com/dp/B000V3O732?tag=creativedi03c-20) comes in a 10.1 ounce can and is listed as a hydrating spray with antioxidants. It is a long-time pharmacy favorite, and a big can lasts a long time. {asin:B000V3O732}
 
 Pick Sturm if you want a polished little mist for your bag or a gift. Pick La Roche-Posay if you would like a big, reliable can for the desk, the gym bag and the bedside table.
 
@@ -60,9 +60,9 @@ Pick Sturm if you want a polished little mist for your bag or a gift. Pick La Ro
 
 If your plans this week involve a dress and a late night, a prep-and-glow mist is a lovely finishing touch. It is the step that makes skin look a little more awake before you walk out the door.
 
-**The splurge:** [Caudalie Beauty Elixir](https://www.amazon.com/dp/B000HEENHU?tag=creativedi03c-20) is listed as a prep, set and glow face mist in a 3.4 fluid ounce bottle. It is a cult classic from a French skincare house, and the iconic bottle looks right at home on a vanity.
+**The splurge:** [Caudalie Beauty Elixir](https://www.amazon.com/dp/B000HEENHU?tag=creativedi03c-20) is listed as a prep, set and glow face mist in a 3.4 fluid ounce bottle. It is a cult classic from a French skincare house, and the iconic bottle looks right at home on a vanity. {asin:B000HEENHU}
 
-**The everyday:** [Mario Badescu Facial Spray with Aloe, Herbs and Rose Water](https://www.amazon.com/dp/B002LC9OES?tag=creativedi03c-20) is listed as a face mist for all skin types in a 4 fluid ounce bottle. It is a long-standing, budget-friendly pick with a light rosy scent, and a favorite for a quick refresh.
+**The everyday:** [Mario Badescu Facial Spray with Aloe, Herbs and Rose Water](https://www.amazon.com/dp/B002LC9OES?tag=creativedi03c-20) is listed as a face mist for all skin types in a 4 fluid ounce bottle. It is a long-standing, budget-friendly pick with a light rosy scent, and a favorite for a quick refresh. {asin:B002LC9OES}
 
 Pick Caudalie if you love a polished vanity staple, or a gift for a friend. Pick Mario Badescu if you want a pretty, simple mist you can spray without thinking about it.
 
@@ -70,9 +70,9 @@ Pick Caudalie if you love a polished vanity staple, or a gift for a friend. Pick
 
 Whatever you spray, a moisturizer is what keeps skin comfortable in cold air and dry indoor heat. This is the step where it genuinely pays to choose something you enjoy, because you will use it every single day.
 
-**The splurge:** [Clinique Moisture Surge 100H Auto-Replenishing Hydrator](https://www.amazon.com/dp/B002A97L3I?tag=creativedi03c-20) is listed as an oil-free face moisturizer, with a bouncy gel-cream feel that sits well under makeup. It is a long-standing favorite for people who like a fresh, lightweight finish.
+**The splurge:** [Clinique Moisture Surge 100H Auto-Replenishing Hydrator](https://www.amazon.com/dp/B002A97L3I?tag=creativedi03c-20) is listed as an oil-free face moisturizer, with a bouncy gel-cream feel that sits well under makeup. It is a long-standing favorite for people who like a fresh, lightweight finish. {asin:B002A97L3I}
 
-**The everyday:** [CeraVe Moisturizing Cream](https://www.amazon.com/dp/B01N4LF19G?tag=creativedi03c-20) is listed as a 16 ounce tub, a rich cream suited to dry skin on the face and body. It is one of the best-known drugstore moisturizers for a reason, and the large tub goes a long way.
+**The everyday:** [CeraVe Moisturizing Cream](https://www.amazon.com/dp/B01N4LF19G?tag=creativedi03c-20) is listed as a 16 ounce tub, a rich cream suited to dry skin on the face and body. It is one of the best-known drugstore moisturizers for a reason, and the large tub goes a long way. {asin:B01N4LF19G}
 
 ![Overhead flat lay of a moisturizer jar, a small glass mist bottle and a satin hair tie on black velvet](/images/hypochlorous-acid-spray-worth-it-3.jpg)
 
